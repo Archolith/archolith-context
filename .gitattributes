@@ -6,3 +6,5 @@
 # cmd.exe needs CRLF.
 *.bat text eol=crlf
 *.cmd text eol=crlf
+# Concurrent changelog entries merge without conflicts
+.agent/CHANGELOG.md merge=union
